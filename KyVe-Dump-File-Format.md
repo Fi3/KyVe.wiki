@@ -1,5 +1,3 @@
-# KyVe Dump File Format
-
 ### Nodes:
 
     node:
