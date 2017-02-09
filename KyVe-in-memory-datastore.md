@@ -27,11 +27,14 @@ MemoryDb is the object that represent the in-memory datastore, is composed by th
       nextPosition: next node byte position the stored db,
       value: string,
       position: node position in the stored db,
-      normalizedIndex: node normalized index, IS 1 FOR THE FIRST NODE
+      normalizedIndex: node normalized index,     IS 1 FOR THE FIRST NODE
       previousKey: previous node key (string),
       nextKey: previous node key (string),
       previousActualIndex: previous node actual index (hash(previousKey)),
     },
+
+    nextPosition === position if node is tail
+    previousKey === key if node is head
 
 * **Actual index**
 
