@@ -20,9 +20,9 @@ The key:value pairs are saved in the nodes of a linked list. Both key and value 
 ### Collision flag
 When we add a node without collisions we set collision to 0. When we add a node that collide with another node we set collision flag to 1 and we put the new node **before** the ones already in the db. When we parse the db and we find a node with collision flag set to 1 mean that we have a bucket, the bucket finish at the first node with collision flag set to 0.
 
-    n = [flag:0, flag:1, flag:1, flag0, flag:0]
-                 \                   /
-                  ------bucket------
+    n = [flag:0, flag:1, flag:1, flag:0, flag:0]
+                 \                    /
+                   ------bucket------
 
     When we insert a node that collide with n[1],n[2],n[3]
     the new node's position is 1
