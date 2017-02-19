@@ -33,7 +33,7 @@ MemoryDb is the object that represent the in-memory datastore, is composed by th
       previousActualIndex: previous node actual index (hash(previousKey)),
     },
 
-    nextPosition === position if node is tail
+    nextPosition === 'tail' if node is tail
     previousKey === key if node is head
 
 * **Actual index**
