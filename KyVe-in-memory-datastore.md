@@ -2,7 +2,7 @@ KyVe keep all the key:value pair in memory for a fast access. In the KyVe stored
 
 MemoryDb is the object that represent the in-memory datastore, is composed by the **header** the **nodes** and the **hashFunction**.
 
-###Header
+### Header
 
     header: { 
       head:  {
@@ -17,11 +17,12 @@ MemoryDb is the object that represent the in-memory datastore, is composed by th
         }
       }
 
-###Nodes
+### Nodes
 
     nodes = {nodeKey1: node1, nodeKey2: node2, ...}
 
-###Node
+### Node
+
     node = {
       collisionFlag: 0 if the hash(nodeKey) do not have collsion else 1,
       nextPosition: next node byte position the stored db,
