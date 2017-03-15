@@ -52,7 +52,7 @@ MemoryDb is the object that represent the in-memory datastore, is composed by th
            ...
            MAX(hash(key0)..., hash(keyn)) => n
 
-###Hash function
+### Hash function
 Is the hash function used for calculate the indexes****
 
 ### Collision flag
